@@ -1,0 +1,16 @@
+# Incoming postings may contain copied personal or employer data; keep them local.
+incoming_jobs/
+
+# Local credentials and environment-specific settings.
+.env
+.env.*
+!.env.example
+
+# Python artifacts.
+__pycache__/
+*.py[cod]
+
+# Common editor/OS noise.
+.DS_Store
+.idea/
+.vscode/

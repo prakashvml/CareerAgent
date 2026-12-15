@@ -1,0 +1,38 @@
+# JSON is a valid YAML subset. Keeping this file in that subset lets the fetcher
+# load it with Python's standard library, without requiring a YAML dependency.
+{
+  "target_titles": ["Example target title — replace me"],
+  "locations": ["Example city/region or country — replace me"],
+  "remote_preference": "remote",
+  "min_salary": 0,
+  "salary_currency": "USD",
+  "must_have_keywords": [],
+  "dealbreakers": [],
+  "job_feeds": [
+    {
+      "type": "greenhouse",
+      "company": "Example Greenhouse board",
+      "board_token": "REPLACE_WITH_BOARD_TOKEN",
+      "enabled": false
+    },
+    {
+      "type": "lever",
+      "company": "Example Lever site",
+      "site": "REPLACE_WITH_SITE_NAME",
+      "enabled": false
+    },
+    {
+      "type": "rss",
+      "company": "Example RSS/Atom feed",
+      "url": "https://example.com/jobs.xml",
+      "enabled": false
+    },
+    {
+      "type": "json",
+      "company": "Example jobs API",
+      "url": "https://example.com/api/jobs",
+      "items_key": "jobs",
+      "enabled": false
+    }
+  ]
+}
